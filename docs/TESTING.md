@@ -1,0 +1,3 @@
+# Verification
+
+Node model fixture compares 256 grayscale luminance values and monotonicity, 196 paired contrast ratios and symmetry, 7,448 type states using independent byte-based oracle; exact known black/white and same, rounded threshold traps (3/4.5/7) and 18/19 bold transition. Browser uses pinned Playwright test-only and existing Chrome. Eight journeys 320/390/768/1280×motion verify actual native color inputs and labels, keyboard size, touch Apply, actual CSS color/size/weight, SVG swatches and ratio marker/threshold positions, text thresholds and ratios, draft/swap/Undo/Reset/archive, all pages/art, strict overflow and 404/no page errors. Hosted evidence only after workflow passes.
