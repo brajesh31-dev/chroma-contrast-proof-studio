@@ -1,0 +1,3 @@
+# Accessibility
+
+Native labeled color inputs, range and select, keyboard/touch, visible focus and standard buttons. Draft status live and applied values textual. The specimen intentionally allows low contrast, so all meaningful numeric and state receipts remain in a separate high-contrast surface. Actual text category and both selected thresholds are stated, not conveyed by color alone. This educational calculation does not guarantee WCAG compliance; font design, actual context, translucency, other criteria and usability are beyond scope. Responsive and keyboard tests are evidence only for tested behaviors.
