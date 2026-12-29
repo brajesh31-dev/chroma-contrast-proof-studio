@@ -1,0 +1,3 @@
+# Contrast and type model
+
+Opaque six-digit sRGB only. Decode byte/255 at ≤0.04045 through v/12.92, otherwise ((v+0.055)/1.055)^2.4. Luminance weights .2126/.7152/.0722. Contrast (max+.05)/(min+.05). Type control is integer CSS px14–32 and weight400/700; large is regular ≥24 or bold ≥18⅔, implemented exact integer comparison. Normal thresholds AA4.5/AAA7, large AA3/AAA4.5. Full precision comparison, rounding display only. Independent oracle uses bit extraction and equivalent byte formula, tests 256 grayscale monotonic values, 196 pair ratios/symmetry, 7,448 threshold combinations and boundary traps. SVG axis x=20+(ratio−1)*18. Not certification or real color management.
